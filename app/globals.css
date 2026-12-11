@@ -1,0 +1,24 @@
+:root { --bg:#111318; --card:#1A1D24; --raised:#23272F; --line:#2A2F38; --fg:#F1F2F4; --muted:#A3A9B5; --accent:#3B5B95; --green:#8FD4A8; --yellow:#F0CE7A; --coral:#F09A8C; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: Inter, system-ui, sans-serif; font-size: 16px; }
+a { color: #C9D4E5; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 24px 20px 64px; }
+.nav { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; align-items: center; }
+.nav a { padding: 10px 16px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); text-decoration: none; color: var(--fg); font-weight: 600; }
+.nav .brand { font-weight: 700; font-size: 18px; margin-right: 12px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin-bottom: 16px; }
+h1 { font-size: 26px; margin: 0 0 16px; } h2 { font-size: 19px; margin: 0 0 12px; }
+.muted { color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; font-size: 14px; }
+td.num, th.num { text-align: right; }
+.scroll { overflow-x: auto; }
+input, select, textarea, button { font: inherit; color: var(--fg); background: var(--raised); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 44px; }
+button { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; cursor: pointer; }
+button.ghost { background: transparent; border-color: var(--line); color: var(--fg); }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--muted); }
+.row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.ok { color: var(--green); } .err { color: var(--coral); }
+.big { font-size: 28px; font-weight: 700; }
